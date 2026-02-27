@@ -12,3 +12,10 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# BrowserApplication is loaded reflectively from SplitApplication via the
+# browser split's class loader. Keep the class name and its constructor/onCreate.
+-keep class org.mozilla.reference.browser.BrowserApplication {
+    <init>(android.content.Context);
+    void onCreate();
+}
