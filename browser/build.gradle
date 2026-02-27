@@ -7,6 +7,14 @@ plugins {
     alias libs.plugins.compose.compiler
 }
 
+androidComponents {
+    beforeVariants(selector().all()) { variantBuilder ->
+        if (variantBuilder.buildType == "release") {
+            variantBuilder.enable = false
+        }
+    }
+}
+
 android {
     namespace = 'org.mozilla.reference.browser.browser'
 
@@ -17,6 +25,12 @@ android {
     }
     defaultConfig {
         minSdkVersion Config.minSdkVersion
+    }
+
+    buildTypes {
+        nightly {
+            matchingFallbacks = ['release']
+        }
     }
 }
 
