@@ -17,12 +17,13 @@ import mozilla.components.support.base.log.Log.Priority.WARN
 import org.mozilla.reference.browser.BrowserApplication
 import org.mozilla.reference.browser.Components
 import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.SplitApplication
 
 /**
  * Get the BrowserApplication object from a context.
  */
 val Context.application: BrowserApplication
-    get() = applicationContext as BrowserApplication
+    get() = (applicationContext as SplitApplication).browserApplication as BrowserApplication
 
 /**
  * Get the requireComponents of this application.

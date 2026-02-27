@@ -5,6 +5,7 @@
 package org.mozilla.reference.browser
 
 import android.app.Application
+import android.content.Context
 import kotlinx.coroutines.DelicateCoroutinesApi
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.GlobalScope
@@ -26,13 +27,13 @@ import org.mozilla.reference.browser.push.WebPushEngineIntegration
 import java.util.concurrent.TimeUnit
 import mozilla.components.support.AppServicesInitializer.Config as AppServicesConfig
 
-open class BrowserApplication : Application() {
-    val components by lazy { Components(this) }
+open class BrowserApplication(context: Context) {
+    val components by lazy { Components(context) }
 
-    override fun onCreate() {
-        super.onCreate()
+    fun onCreate() {
+        android.util.Log.d(LOGTAG, "BrowserApplication.onCreate()")
 
-        setupCrashReporting(this)
+//        setupCrashReporting(this)
 
         AppServicesInitializer.init(
             AppServicesConfig(components.analytics.crashReporter),
@@ -40,14 +41,6 @@ open class BrowserApplication : Application() {
         RustHttpConfig.setClient(lazy { components.core.client })
 
         Log.addSink(AndroidLogSink())
-
-        if (!isMainProcess()) {
-            // If this is not the main process then do not continue with the initialization here. Everything that
-            // follows only needs to be done in our app's main process and should not be done in other processes like
-            // a GeckoView child process or the crash handling process. Most importantly we never want to end up in a
-            // situation where we create a GeckoRuntime from the Gecko child process (
-            return
-        }
 
         components.core.engine.warmUp()
 
@@ -110,13 +103,13 @@ open class BrowserApplication : Application() {
         }
     }
 
-    override fun onTrimMemory(level: Int) {
-        super.onTrimMemory(level)
-        runOnlyInMainProcess {
-            components.core.store.dispatch(SystemAction.LowMemoryAction(level))
-            components.core.icons.onTrimMemory(level)
-        }
-    }
+//    override fun onTrimMemory(level: Int) {
+//        super.onTrimMemory(level)
+//        runOnlyInMainProcess {
+//            components.core.store.dispatch(SystemAction.LowMemoryAction(level))
+//            components.core.icons.onTrimMemory(level)
+//        }
+//    }
 
     @OptIn(DelicateCoroutinesApi::class)
     private fun restoreBrowserState() =
@@ -137,13 +130,14 @@ open class BrowserApplication : Application() {
 
     companion object {
         const val NON_FATAL_CRASH_BROADCAST = "org.mozilla.reference.browser"
+        private const val LOGTAG = "SplitApplication"
     }
 }
 
-private fun setupCrashReporting(application: BrowserApplication) {
-    application
-        .components
-        .analytics
-        .crashReporter
-        .install(application)
-}
+//private fun setupCrashReporting(application: BrowserApplication) {
+//    application
+//        .components
+//        .analytics
+//        .crashReporter
+//        .install(application)
+//}

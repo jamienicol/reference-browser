@@ -39,4 +39,26 @@ project.configurations.configureEach {
 
 dependencies {
     implementation project(':app')
+
+    androidTestImplementation libs.androidx.test.espresso.core
+    androidTestImplementation libs.androidx.test.espresso.idling.resources
+    constraints {
+        implementation(libs.androidx.test.monitor)
+    }
+    androidTestImplementation libs.androidx.test.monitor
+    androidTestImplementation libs.androidx.test.rules
+    androidTestImplementation libs.androidx.test.runner
+    androidTestImplementation libs.androidx.test.uiautomator
+
+    androidTestImplementation libs.hamcrest.core
+    androidTestImplementation libs.hamcrest.library
+    androidTestImplementation libs.junit
+    androidTestImplementation libs.mockwebserver
+    androidTestImplementation libs.okhttp
+    constraints {
+        implementation(libs.okio)  // needed to avoid picking up an older release transitively
+    }
+    androidTestImplementation libs.okio
+
+    androidTestUtil libs.androidx.test.orchestrator
 }
