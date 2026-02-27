@@ -1,0 +1,42 @@
+/* This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
+
+plugins {
+    alias libs.plugins.android.dynamic.feature
+    alias libs.plugins.compose.compiler
+}
+
+android {
+    namespace = 'org.mozilla.reference.browser.browser'
+
+    compileSdk {
+        version = release(Config.compileSdkMajorVersion) {
+            minorApiLevel = Config.compileSdkMinorVersion
+        }
+    }
+    defaultConfig {
+        minSdkVersion Config.minSdkVersion
+    }
+}
+
+kotlin {
+    jvmToolchain(Config.jvmTargetCompatibility)
+}
+
+// Select the Glean from GeckoView.
+// `service-sync-logins` requires Glean, which pulls in glean-native,
+// but that's also provided by geckoview-omni, so now we need to select which one to use.
+project.configurations.configureEach {
+    resolutionStrategy.capabilitiesResolution.withCapability("org.mozilla.telemetry:glean-native") {
+        def toBeSelected = candidates.find { it.id instanceof ModuleComponentIdentifier && it.id.module.contains('geckoview') }
+        if (toBeSelected != null) {
+            select(toBeSelected)
+        }
+        because 'use GeckoView Glean instead of standalone Glean'
+    }
+}
+
+dependencies {
+    implementation project(':app')
+}

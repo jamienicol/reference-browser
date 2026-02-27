@@ -151,7 +151,9 @@ android {
 
     splits {
         abi {
-            enable = true
+            // Disabled: ABI splits are incompatible with dynamic feature modules in AGP 9.
+            // ABI splitting is handled by bundletool when using App Bundles.
+            enable = false
 
             reset()
 
@@ -160,6 +162,8 @@ android {
     }
 
     namespace = 'org.mozilla.reference.browser'
+
+    dynamicFeatures = [':browser']
 }
 
 kotlin {
