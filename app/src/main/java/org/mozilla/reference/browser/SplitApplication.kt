@@ -26,6 +26,11 @@ class SplitApplication : Application() {
         super.onCreate()
 
         if (isMainProcess()) {
+            // Pre-load JNA native library from the base APK before the split
+            // class loader is used, otherwise JNA's static initializer fails
+            // to find libjnidispatch.so from the split's class loader context.
+            System.loadLibrary("jnidispatch")
+
             val splitContext = createContextForSplit("browser")
             val clazz = splitContext.classLoader.loadClass(
                 "org.mozilla.reference.browser.BrowserApplication"

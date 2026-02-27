@@ -127,6 +127,15 @@ android {
         buildConfig = true
     }
 
+    packaging {
+        jniLibs {
+            // JNA's native libraries (from its JAR) are compressed in the APK
+            // and can't be loaded directly. Force extraction so they're
+            // available on disk for System.loadLibrary().
+            useLegacyPackaging = true
+        }
+    }
+
     buildTypes {
         debug {
             applicationIdSuffix ".debug"
