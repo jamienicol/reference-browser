@@ -7,4 +7,11 @@
         <attr name="titleColor" format="color" />
         <attr name="summaryColor" format="color" />
     </declare-styleable>
+
+    <!-- Stub attrs: real definitions from libraries in browser split -->
+    <attr name="mozac_primary_text_color" format="color" />
+    <attr name="findInPageResultCountTextColor" format="color" />
+    <attr name="findInPageButtonsTint" format="color" />
+    <attr name="findInPageQueryHintTextColor" format="color" />
+    <attr name="findInPageQueryTextColor" format="color" />
 </resources>

@@ -14,4 +14,7 @@
 
     <!-- Overriding color of tab counter icon in toolbar -->
     <color name="mozac_ui_tabcounter_default_tint" tools:ignore="UnusedResources">@color/icons</color>
+
+    <!-- Stub: real value from mozilla ui-colors in browser split -->
+    <color name="photonDarkGrey90">#1a1a1a</color>
 </resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stub resource: the real value is provided by Google Play Services
+     in the browser split. This satisfies the resource linker for the base. -->
+<resources>
+    <integer name="google_play_services_version">12451000</integer>
+</resources>

@@ -207,4 +207,9 @@
     <string name="customize_addon_collection_user_hint">Collection owner (User ID)</string>
     <!-- Toast shown after confirming the custom add-on collection configuration -->
     <string name="toast_customize_addon_collection_done">Add-on collection modified. Quitting the application to apply changes…</string>
+
+    <!-- Stub strings: real values from libraries in browser split -->
+    <string name="mozac_browser_tabstray_open_tab">Open tab</string>
+    <string name="mozac_browser_tabstray_close_tab">Close tab</string>
+    <string name="mozac_feature_addons_addons">Add-ons</string>
 </resources>
