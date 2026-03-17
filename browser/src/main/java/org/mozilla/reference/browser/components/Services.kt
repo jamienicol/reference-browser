@@ -12,7 +12,7 @@ import mozilla.components.feature.accounts.FirefoxAccountsAuthFeature
 import mozilla.components.feature.app.links.AppLinksInterceptor
 import mozilla.components.feature.tabs.TabsUseCases
 import mozilla.components.service.fxa.manager.FxaAccountManager
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 import org.mozilla.reference.browser.ext.getPreferenceKey
 
 /**

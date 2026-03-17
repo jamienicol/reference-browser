@@ -34,7 +34,7 @@ import mozilla.components.support.base.feature.LifecycleAwareFeature
 import mozilla.components.support.base.feature.UserInteractionHandler
 import mozilla.components.support.base.log.logger.Logger
 import org.mozilla.reference.browser.BrowserActivity
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 import org.mozilla.reference.browser.ext.share
 
 @Suppress("LongParameterList")

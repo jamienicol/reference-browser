@@ -40,7 +40,6 @@
         android:label="@string/app_name"
         android:supportsRtl="true"
         android:usesCleartextTraffic="true"
-        android:theme="@style/AppThemeNotActionBar"
         android:name=".SplitApplication"
         tools:ignore="UnusedAttribute">
 

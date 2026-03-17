@@ -22,15 +22,15 @@ import androidx.preference.SwitchPreferenceCompat
 import mozilla.components.service.fxa.manager.SCOPE_PROFILE
 import mozilla.components.service.fxa.manager.SCOPE_SYNC
 import mozilla.components.support.ktx.android.view.showKeyboard
-import org.mozilla.reference.browser.R
-import org.mozilla.reference.browser.R.string.pref_key_about_page
-import org.mozilla.reference.browser.R.string.pref_key_firefox_account
-import org.mozilla.reference.browser.R.string.pref_key_make_default_browser
-import org.mozilla.reference.browser.R.string.pref_key_override_amo_collection
-import org.mozilla.reference.browser.R.string.pref_key_pair_sign_in
-import org.mozilla.reference.browser.R.string.pref_key_privacy
-import org.mozilla.reference.browser.R.string.pref_key_remote_debugging
-import org.mozilla.reference.browser.R.string.pref_key_sign_in
+import org.mozilla.reference.browser.browser.R
+import org.mozilla.reference.browser.browser.R.string.pref_key_about_page
+import org.mozilla.reference.browser.browser.R.string.pref_key_firefox_account
+import org.mozilla.reference.browser.browser.R.string.pref_key_make_default_browser
+import org.mozilla.reference.browser.browser.R.string.pref_key_override_amo_collection
+import org.mozilla.reference.browser.browser.R.string.pref_key_pair_sign_in
+import org.mozilla.reference.browser.browser.R.string.pref_key_privacy
+import org.mozilla.reference.browser.browser.R.string.pref_key_remote_debugging
+import org.mozilla.reference.browser.browser.R.string.pref_key_sign_in
 import org.mozilla.reference.browser.autofill.AutofillPreference
 import org.mozilla.reference.browser.ext.getPreferenceKey
 import org.mozilla.reference.browser.ext.requireComponents
@@ -56,7 +56,7 @@ class SettingsFragment : PreferenceFragmentCompat() {
 
         setupPreferences()
         getActionBarUpdater().apply {
-            updateTitle(R.string.settings)
+            updateTitle(org.mozilla.reference.browser.R.string.settings)
         }
     }
 

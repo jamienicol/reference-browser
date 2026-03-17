@@ -13,7 +13,7 @@ import androidx.appcompat.widget.SwitchCompat
 import androidx.core.net.toUri
 import androidx.preference.Preference
 import androidx.preference.PreferenceViewHolder
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 
 class AutofillPreference
     @JvmOverloads

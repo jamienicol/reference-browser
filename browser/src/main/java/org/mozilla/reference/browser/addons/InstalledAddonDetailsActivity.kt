@@ -22,7 +22,7 @@ import mozilla.components.feature.addons.AddonManagerException
 import mozilla.components.feature.addons.ui.translateName
 import mozilla.components.support.ktx.android.view.setupPersistentInsets
 import mozilla.components.support.utils.ext.getParcelableExtraCompat
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 import org.mozilla.reference.browser.ext.components
 import mozilla.components.feature.addons.R as addonsR
 

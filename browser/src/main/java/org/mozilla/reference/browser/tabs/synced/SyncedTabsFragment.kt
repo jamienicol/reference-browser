@@ -14,7 +14,7 @@ import androidx.fragment.app.Fragment
 import mozilla.components.browser.storage.sync.Tab
 import mozilla.components.feature.syncedtabs.SyncedTabsFeature
 import mozilla.components.support.base.feature.ViewBoundFeatureWrapper
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 import org.mozilla.reference.browser.ext.components
 
 class SyncedTabsFragment : Fragment() {

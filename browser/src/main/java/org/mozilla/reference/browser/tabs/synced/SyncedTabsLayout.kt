@@ -19,7 +19,7 @@ import mozilla.components.feature.syncedtabs.view.SyncedTabsView.ErrorType.NO_TA
 import mozilla.components.feature.syncedtabs.view.SyncedTabsView.ErrorType.SYNC_ENGINE_UNAVAILABLE
 import mozilla.components.feature.syncedtabs.view.SyncedTabsView.ErrorType.SYNC_NEEDS_REAUTHENTICATION
 import mozilla.components.feature.syncedtabs.view.SyncedTabsView.ErrorType.SYNC_UNAVAILABLE
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 
 class SyncedTabsLayout
     @JvmOverloads

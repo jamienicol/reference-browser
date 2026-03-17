@@ -8,7 +8,7 @@ import android.view.View
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import mozilla.components.browser.storage.sync.Tab
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 import org.mozilla.reference.browser.tabs.synced.SyncedTabsAdapter.AdapterItem
 
 sealed class SyncedTabsViewHolder(

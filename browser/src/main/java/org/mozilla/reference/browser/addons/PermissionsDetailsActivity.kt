@@ -21,7 +21,7 @@ import mozilla.components.feature.addons.Addon
 import mozilla.components.feature.addons.ui.translateName
 import mozilla.components.support.ktx.android.view.setupPersistentInsets
 import mozilla.components.support.utils.ext.getParcelableExtraCompat
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 
 private const val LEARN_MORE_URL =
     "https://support.mozilla.org/kb/permission-request-messages-firefox-extensions"

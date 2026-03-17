@@ -12,7 +12,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import mozilla.components.support.base.feature.UserInteractionHandler
 import mozilla.components.support.ktx.android.view.setupPersistentInsets
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 
 class SettingsActivity :
     AppCompatActivity(),

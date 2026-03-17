@@ -16,7 +16,7 @@ import mozilla.components.support.base.log.Log
 import mozilla.components.support.base.log.Log.Priority.WARN
 import org.mozilla.reference.browser.BrowserApplication
 import org.mozilla.reference.browser.Components
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 import org.mozilla.reference.browser.SplitApplication
 
 /**

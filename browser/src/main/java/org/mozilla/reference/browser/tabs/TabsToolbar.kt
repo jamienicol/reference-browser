@@ -7,7 +7,7 @@ package org.mozilla.reference.browser.tabs
 import android.content.Context
 import android.util.AttributeSet
 import mozilla.components.feature.tabs.tabstray.TabsFeature
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 import org.mozilla.reference.browser.ext.components
 import mozilla.components.ui.icons.R as iconsR
 

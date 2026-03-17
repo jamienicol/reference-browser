@@ -191,7 +191,6 @@ project.configurations.configureEach {
 }
 
 dependencies {
-    implementation libs.androidx.preference.ktx
     implementation libs.mozilla.geckoview.nightly.omni
     implementation libs.mozilla.feature.addons
 }

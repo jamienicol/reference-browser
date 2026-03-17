@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Stub: real paths provided by mozilla.feature.downloads in browser split -->
 <paths>
-    <external-path name="download" path="." />
+<!--    <external-path name="download" path="." />-->
 </paths>

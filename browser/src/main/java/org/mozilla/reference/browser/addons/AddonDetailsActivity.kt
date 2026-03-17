@@ -21,7 +21,7 @@ import mozilla.components.feature.addons.ui.translateDescription
 import mozilla.components.feature.addons.ui.translateName
 import mozilla.components.support.ktx.android.view.setupPersistentInsets
 import mozilla.components.support.utils.ext.getParcelableExtraCompat
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 import java.text.DateFormat
 import java.text.SimpleDateFormat
 import java.util.Locale

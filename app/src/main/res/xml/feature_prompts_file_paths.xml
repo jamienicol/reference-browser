@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Stub: real paths provided by mozilla.feature.prompts in browser split -->
 <paths>
-    <cache-path name="temp_files" path="." />
+<!--    <cache-path name="temp_files" path="." />-->
 </paths>

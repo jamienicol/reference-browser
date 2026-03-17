@@ -22,7 +22,7 @@ import androidx.fragment.app.Fragment
 import mozilla.components.Build
 import org.mozilla.geckoview.BuildConfig.MOZ_APP_BUILDID
 import org.mozilla.geckoview.BuildConfig.MOZ_APP_VERSION
-import org.mozilla.reference.browser.R
+import org.mozilla.reference.browser.browser.R
 
 class AboutFragment : Fragment() {
     override fun onCreateView(
@@ -37,7 +37,7 @@ class AboutFragment : Fragment() {
     ) {
         super.onViewCreated(view, savedInstanceState)
 
-        val appName = requireContext().resources.getString(R.string.app_name)
+        val appName = requireContext().resources.getString(org.mozilla.reference.browser.R.string.app_name)
         (activity as AppCompatActivity).title = getString(R.string.preferences_about_page)
 
         val aboutText = try {
