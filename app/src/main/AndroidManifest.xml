@@ -66,6 +66,19 @@
             android:name="mozilla.components.feature.prompts.provider.FileProvider"
             android:authorities="${applicationId}.feature.prompts.fileprovider"
             tools:node="remove" />
+
+        <!-- WorkManagerInitializer is in the browser feature module, not base. Remove it from
+             the auto-startup initializer and let BrowserApplication initialize it manually. -->
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            android:exported="false"
+            tools:node="merge">
+            <meta-data
+                android:name="androidx.work.WorkManagerInitializer"
+                android:value="androidx.startup.Initializer"
+                tools:node="remove" />
+        </provider>
     </application>
 
 </manifest>

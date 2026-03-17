@@ -6,6 +6,8 @@ package org.mozilla.reference.browser
 
 import android.app.Application
 import android.content.Context
+import androidx.work.Configuration
+import androidx.work.WorkManager
 import kotlinx.coroutines.DelicateCoroutinesApi
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.GlobalScope
@@ -27,11 +29,15 @@ import org.mozilla.reference.browser.push.WebPushEngineIntegration
 import java.util.concurrent.TimeUnit
 import mozilla.components.support.AppServicesInitializer.Config as AppServicesConfig
 
-open class BrowserApplication(context: Context) {
+open class BrowserApplication(private val context: Context) {
     val components by lazy { Components(context) }
 
     fun onCreate() {
         android.util.Log.d(LOGTAG, "BrowserApplication.onCreate()")
+
+        // WorkManagerInitializer was removed from the base manifest startup (its class lives in
+        // the browser feature module). Initialize WorkManager manually here instead.
+        WorkManager.initialize(context, Configuration.Builder().build())
 
 //        setupCrashReporting(this)
 
