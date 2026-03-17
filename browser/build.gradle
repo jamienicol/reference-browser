@@ -32,6 +32,12 @@ android {
             matchingFallbacks = ['release']
         }
     }
+
+    packaging {
+        jniLibs {
+            excludes += ["lib/armeabi/**", "lib/mips/**", "lib/mips64/**"]
+        }
+    }
 }
 
 kotlin {

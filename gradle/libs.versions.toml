@@ -167,6 +167,8 @@ mozilla-feature-webauthn = { group = "org.mozilla.components", name = "feature-w
 mozilla-feature-webcompat = { group = "org.mozilla.components", name = "feature-webcompat", version.ref = "android-components" }
 mozilla-feature-webnotifications = { group = "org.mozilla.components", name = "feature-webnotifications", version.ref = "android-components" }
 
+mozilla-geckoview-nightly-omni = { group = "org.mozilla.geckoview", name = "geckoview-nightly-omni", version.ref = "android-components" }
+
 mozilla-lib-crash-base = { group = "org.mozilla.components", name = "lib-crash", version.ref = "android-components" }
 mozilla-lib-crash-sentry = { group = "org.mozilla.components", name = "lib-crash-sentry", version.ref = "android-components" }
 mozilla-lib-dataprotect = { group = "org.mozilla.components", name = "lib-dataprotect", version.ref = "android-components" }
