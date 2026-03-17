@@ -192,7 +192,10 @@ project.configurations.configureEach {
 
 dependencies {
     implementation libs.mozilla.geckoview.nightly.omni
-    implementation libs.mozilla.feature.addons
+    // activity (and its savedstate transitive dep) was previously brought into base by
+    // feature.addons. Without it, R8 cannot unambiguously assign androidx.savedstate.R
+    // to the base module and fails with "Compilation failed to complete".
+    implementation libs.androidx.activity
 }
 
 // -------------------------------------------------------------------------------------------------

@@ -35,7 +35,10 @@ android {
 
     packaging {
         jniLibs {
-            excludes += ["lib/armeabi/**", "lib/mips/**", "lib/mips64/**"]
+            excludes += ["lib/armeabi/**", "lib/mips/**", "lib/mips64/**", "lib/x86/**"]
+        }
+        resources {
+            excludes += ["META-INF/*.version"]
         }
     }
 }

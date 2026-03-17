@@ -8,4 +8,6 @@
     <!-- Activity labels referenced from manifests (must be in base module) -->
     <string name="settings">Settings</string>
     <string name="synced_tabs">Synced Tabs</string>
+    <!-- Stub: real value from feature-addons in browser split -->
+    <string name="mozac_feature_addons_addons">Add-ons</string>
 </resources>

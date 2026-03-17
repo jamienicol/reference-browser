@@ -19,3 +19,11 @@
     <init>(android.content.Context);
     void onCreate();
 }
+
+# R class fields are referenced by both the base and browser feature APKs.
+# Prevent R8 from inlining/optimising them, which can cause "Compilation
+# failed to complete" errors when the same library R class appears in both
+# the base and feature module class inputs.
+-keepclassmembers class **.R$* {
+    public static <fields>;
+}
